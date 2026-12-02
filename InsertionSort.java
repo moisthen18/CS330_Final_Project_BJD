@@ -16,7 +16,8 @@ public class InsertionSort {
                 if (a[j] > key) {
                     a[j + 1] = a[j];
                     j--;
-                } else {
+                } 
+                else {
                     break;  // so the key belong in this spot and stop looking
                 }
             }
