@@ -41,7 +41,8 @@ public class MergeSort {
             if (a[i] <= a[j]) {
                 temp[k] = a[i];
                 i++;
-            } else {
+            } 
+            else {
                 temp[k] = a[j];
                 j++;
             }
@@ -73,4 +74,3 @@ public class MergeSort {
         return comparisons;
     }
 }
-
